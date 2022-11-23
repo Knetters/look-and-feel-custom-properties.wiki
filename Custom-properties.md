@@ -35,3 +35,13 @@ Dan staat het zo weergegeven in de CSS:
     box-shadow: inset 0 0 0 3px var(--blue);
 }
 ```
+
+Het is ook handiger om de naam blauw te onthouden in de plaats van #5052c9. Zo hoef je niet steeds terug te zoeken in de CSS of in de style guide. Heel handig dus.
+
+Bij formulieren heb ik ook met spacing gespeeld. Dit zijn de custom properties die ik heb aangemaakt los van de kleuren:
+
+```
+  --small-spacing: .5em;
+  --normal-spacing: 1em;
+  --large-spacing: 2em;
+```
