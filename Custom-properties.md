@@ -45,3 +45,5 @@ Bij formulieren heb ik ook met spacing gespeeld. Dit zijn de custom properties d
   --normal-spacing: 1em;
   --large-spacing: 2em;
 ```
+
+Deze waardes kwamen veel voor in de margin van mijn input velden en daarom heb ik ze duidelijker aangegeven. Ik ben alleen benieuwd welke benaming ik ze moet geven als er een grotere waarde komt. `--mega-spacing`? `--giga-spacing`? Dat is zorgen voor later denk ik. Dit is wat er nu gebruikt wordt.
