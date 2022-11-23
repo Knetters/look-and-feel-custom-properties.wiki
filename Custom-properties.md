@@ -20,3 +20,18 @@ Dit zijn de custom properties van de knoppen. Hier had ik alleen de kleuren nodi
     --gradient: linear-gradient(90deg, rgba(80,82,194,1) 0%, rgba(131,58,180,1) 100%);
 }
 ```
+
+Dan staat het zo weergegeven in de CSS:
+
+```
+.blue-btn {
+    background-color: var(--blue);
+    color: var(--white);
+}
+
+.blue-btn:hover {
+    background-color: var(--white);
+    color: var(--blue);
+    box-shadow: inset 0 0 0 3px var(--blue);
+}
+```
