@@ -7,3 +7,16 @@ Ik heb gekenmerkt dat je vaker dingen opnieuw gebruikt dan dat je zelf door hebt
 
 # 📯 Bouwen
 Alle custom properties heb ik voor het gemak in de root geschreven. Zo kan de gebruiker van de styleguide ze ook makkelijk in een keer copieren.
+
+Dit zijn de custom properties van de knoppen. Hier had ik alleen de kleuren nodig.
+```
+:root {
+    /* Custom properties */
+    --blue: #5052c9;
+    --green: #00ffec;
+    --purple: #833ab4;
+    --white: #fff;
+    --black: #000;
+    --gradient: linear-gradient(90deg, rgba(80,82,194,1) 0%, rgba(131,58,180,1) 100%);
+}
+```
